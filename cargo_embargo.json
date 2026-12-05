@@ -1,0 +1,20 @@
+{
+  "features": [
+    "default-hasher",
+    "inline-more"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_hashbrown_license": "external_rust_crates_hashbrown-0.15_license",
+    "libfoldhash": "libfoldhash_0_1",
+    "libhashbrown": "libhashbrown_0_15"
+  },
+  "package": {
+    "hashbrown": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  }
+}
